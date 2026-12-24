@@ -14,14 +14,6 @@ android {
         versionName "1.0"
     }
 
-    sourceSets {
-        main {
-            manifest.srcFile 'Src/principal/AndroidManifest.xml'
-            java.srcDirs = ['Src/principal/java']
-            res.srcDirs = ['Src/principal/res']
-        }
-    }
-
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
