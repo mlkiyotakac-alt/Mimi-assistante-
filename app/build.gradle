@@ -3,15 +3,23 @@ plugins {
 }
 
 android {
-    namespace 'com.mim.assistante'
+    namespace 'com.mim.assistant'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'com.mim.assistante'
-        minSdk 28
+        applicationId 'com.mim.assistant'
+        minSdk 26
         targetSdk 34
         versionCode 1
-        versionName '1.0'
+        versionName "1.0"
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile 'Src/principal/AndroidManifest.xml'
+            java.srcDirs = ['Src/principal/java']
+            res.srcDirs = ['Src/principal/res']
+        }
     }
 
     compileOptions {
